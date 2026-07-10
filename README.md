@@ -31,8 +31,12 @@ Chat with contracts, NDAs, and judgments; get cited answers, structured summarie
 `RAG` · `FAISS` · `BM25` · `fastembed` · `Ollama` · `PyMuPDF`
 
 **🛒 [SmartBilling POS](https://github.com/Adi6k/smartbilling-pos)** — Vision-assisted point-of-sale system
-Point a camera at a product; a **custom-trained YOLOv8 model** identifies it and bills it automatically. Adds weight-based pricing via scale integration and **anomaly detection** (price overrides, low-confidence detections, excessive undos). Offline-first with a React 19 + FastAPI stack. *Built collaboratively with [Chiraanth S](https://github.com/chiraanthh).*
+Point a camera at a product; a **custom-trained YOLOv8 model** identifies it and bills it automatically. Adds weight-based pricing via scale integration and **anomaly detection** (price overrides, low-confidence detections, excessive undos). Offline-first with a React 19 + FastAPI stack.
 `React` · `TypeScript` · `FastAPI` · `YOLOv8` · `SQLite`
+
+**🐅 [ROYDEN](https://github.com/Adi6k/royden-clothing)** — Premium clothing brand landing page
+A single-page site for a menswear label — "elevated essentials, bold silhouettes, and timeless statement pieces." Built around a **glassmorphism visual system** (custom liquid-glass CSS) layered over full-bleed cinematic imagery, with scroll-based reveals and no framework overhead.
+`HTML` · `CSS` · `JavaScript`
 
 ---
 
