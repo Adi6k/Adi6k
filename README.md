@@ -30,6 +30,10 @@ Real-time object detection (YOLOv8) turned into spoken, context-aware descriptio
 Chat with contracts, NDAs, and judgments; get cited answers, structured summaries, and a **10-clause compliance audit** rolled into a 0–100 health score. Built on a **hybrid RAG engine** (FAISS dense + BM25 sparse fusion) with quantized ONNX embeddings and per-document index caching. Runs on local Ollama models — documents never leave the machine.
 `RAG` · `FAISS` · `BM25` · `fastembed` · `Ollama` · `PyMuPDF`
 
+**🏥 [Medical Coding Platform](https://github.com/Adi6k/medical-project)** — Full-stack platform for US healthcare revenue cycle management
+Ingests clinical documents (PDF, scans, XML, XLSX) and extracts **ICD-10 / CPT / HCPCS** codes with confidence scoring, then routes each record through **reviewer assignment, physician queries, and CDI recommendations** — all behind JWT auth with fine-grained RBAC and a full audit trail. OCR via AWS Textract, S3 file storage, Docker-deployed.
+`Node.js` · `Express` · `MongoDB` · `React` · `AWS` · `Docker`
+
 **🛒 [SmartBilling POS](https://github.com/Adi6k/smartbilling-pos)** — Vision-assisted point-of-sale system
 Point a camera at a product; a **custom-trained YOLOv8 model** identifies it and bills it automatically. Adds weight-based pricing via scale integration and **anomaly detection** (price overrides, low-confidence detections, excessive undos). Offline-first with a React 19 + FastAPI stack.
 `React` · `TypeScript` · `FastAPI` · `YOLOv8` · `SQLite`
