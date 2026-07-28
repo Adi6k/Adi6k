@@ -35,7 +35,7 @@ Point a camera at a product; a **custom-trained YOLOv8 model** identifies it and
 `React` · `TypeScript` · `FastAPI` · `YOLOv8` · `SQLite`
 
 **🐅 [ROYDEN](https://github.com/Adi6k/royden-clothing)** — Premium clothing brand landing page
-A single-page site for a menswear label — "elevated essentials, bold silhouettes, and timeless statement pieces." Built around a **glassmorphism visual system** (custom liquid-glass CSS) layered over full-bleed cinematic imagery, with scroll-based reveals and no framework overhead.
+A single-page site for a menswear label — "elevated essentials, bold silhouettes, and timeless statement pieces." Built around a **glassmorphism visual system** (custom liquid-glass CSS) layered over full-bleed cinematic imagery, with scroll-based reveals and no framework overhead. link- www.royden.store
 `HTML` · `CSS` · `JavaScript`
 
 ---
