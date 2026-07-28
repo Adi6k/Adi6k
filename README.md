@@ -40,15 +40,6 @@ A single-page site for a menswear label — "elevated essentials, bold silhouett
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adi6k&show_icons=true&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adi6k&layout=compact&hide_border=true" />
-</p>
-
----
-
 ### 🤝 Connect
 
 📫 **adit.mahadev@gmail.com**
